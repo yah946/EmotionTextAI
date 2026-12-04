@@ -1,0 +1,5 @@
+,baseline
+accuracy_score,0.888
+precision_score,0.8949006744584752
+recall_score,0.888
+f1_score,0.8894282597418701
